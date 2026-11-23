@@ -1,0 +1,6 @@
+requests
+dnspython
+tldextract
+python-whois
+beautifulsoup4
+fpdf2

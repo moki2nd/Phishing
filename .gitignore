@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated reports (contain analysis results of real domains)
+reports/
+
+# RDAP bootstrap cache, downloaded again when missing or old
+data/rdap_bootstrap.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

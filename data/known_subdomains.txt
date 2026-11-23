@@ -1,0 +1,4 @@
+# Inventory of the organization's known subdomains, one per line.
+# Either the name alone ("www") or the full name ("www.example.com").
+# Subdomains found that are NOT in this list are flagged as unknown.
+# If the file is empty the check is skipped.
